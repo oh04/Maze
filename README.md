@@ -1,17 +1,22 @@
 # Maze
 
-A Python maze game built with Tkinter. Find the exit while exploring in the dark, then compare your route with the shortest path.
+Navigate a randomized maze in the dark and compare your route with the shortest path.
 
-- Random mazes generated with depth-first search
-- Arrow keys or WASD to move
-- Difficulty presets and custom settings
-- Shortest paths found with bfs
-- Stats for each difficulty during the session
+- Randomized depth-first search (DFS) generates passages.
+- Breadth-first search (BFS) finds the shortest route in the unweighted grid.
+- Wall rules, movement, and pathfinding live in a separate model from the Tkinter interface.
+- Arrow keys or WASD move the player. Difficulty presets, custom dimensions, and session stats are available.
 
-Requires Python 3.12+ with Tkinter.
+## Run
 
-Run the game:
+Use Python 3.12 or later with Tkinter.
 
 ```bash
 python3 app.py
+```
+
+## Model checks
+
+```bash
+python3 test_maze.py
 ```
